@@ -1,0 +1,223 @@
+canonical_identifier: bkk:krp/KR6w0040/v1
+canonical_location: https://kanripo.org/bkk/KR6w0040/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 天台名目類聚鈔
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D40/D40n8903.xml
+    old_id: D40n8903
+  edition:
+    short: bkk
+editions:
+- short: 國圖
+  label: 國圖
+  source_xml_id: wit.orig
+- short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0040_000.yaml, hash: 'sha256:1788b6947d6ea4f91d4432e3563552c563abb81ee865c449e26fabbf735bdbb8'}
+  - {seq: 2, filename: KR6w0040_002.yaml, hash: 'sha256:0fcb88555dd16de73a4739dfc58c1b45f001e9ea2f863f29712c242644bba3f6'}
+  - {seq: 3, filename: KR6w0040_003.yaml, hash: 'sha256:2dc179cdb02c965d39950e663443f2f7b20269cd7025a273a1460da963e84efe'}
+  - {seq: 4, filename: KR6w0040_004.yaml, hash: 'sha256:69aa3328a46c43c48a44a0e43575e832a9143dbcc5abcc812fb4ed70ba7bff1a'}
+  - {seq: 5, filename: KR6w0040_005.yaml, hash: 'sha256:8387e8ac70018ca2236b2ec864f907dd96b30e57e538599379d7f8ef2a3fa2cf'}
+  - {seq: 6, filename: KR6w0040_006.yaml, hash: 'sha256:01c18e291e0a299d91aa0f8d5e80cdbcb4afd9068a5eef1de830b80bca41ce85'}
+  - {seq: 7, filename: KR6w0040_007.yaml, hash: 'sha256:b6ba58e5b2b96f0592ed738c84121c0344a626d5e79aa7214a11a9a5d219054c'}
+  - {seq: 8, filename: KR6w0040_008.yaml, hash: 'sha256:19342e7f0c01b9100413622d26b545d79cec82198ac928e319c6a4c52362f73a'}
+  - {seq: 9, filename: KR6w0040_009.yaml, hash: 'sha256:1d94753cb9791fe9fddbab5afbb7ac863913bb9f16678db4614a8191398918d2'}
+  - {seq: 10, filename: KR6w0040_010.yaml, hash: 'sha256:b804825c7ed1145eb824a9be975fb30216da4123c52e5ac7230a2d6372bc473c'}
+  - {seq: 11, filename: KR6w0040_011.yaml, hash: 'sha256:d816e3788ccfe7c95f4f42cbf70c960480e37a23fb929d037d3c43405b588a98'}
+  - {seq: 12, filename: KR6w0040_012.yaml, hash: 'sha256:6f65d4959912c0d3a29717494d487b780beecda8a42808e8a20ba2a9c41d2837'}
+  - {seq: 13, filename: KR6w0040_013.yaml, hash: 'sha256:20c9d8a2a5b618d7f5bc191c689c747d549f8d4420327aafb36967b0d52d5049'}
+  - {seq: 7, filename: KR6w0040_007.yaml, hash: 'sha256:b6ba58e5b2b96f0592ed738c84121c0344a626d5e79aa7214a11a9a5d219054c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0040_000.markers.yaml, hash: 'sha256:a718dccf486360bec6a5fb3035e7ca99247a49114e9ad010e570718503ce2209'}
+  - {seq: 2, role: markers, filename: assets/KR6w0040_002.markers.yaml, hash: 'sha256:9afa7042fc943d1bf6ce33d9da2f101924822cd4f4903b2ca089edd014306270'}
+  - {seq: 3, role: markers, filename: assets/KR6w0040_003.markers.yaml, hash: 'sha256:6e97dad00de13c654c80fd6323d0714f2278a92dfb34db3a2b3e92513c1ec75c'}
+  - {seq: 4, role: markers, filename: assets/KR6w0040_004.markers.yaml, hash: 'sha256:faed69e9d962749fa2243757adfd0c7654406d54cf8c95c63f69862e30dca725'}
+  - {seq: 5, role: markers, filename: assets/KR6w0040_005.markers.yaml, hash: 'sha256:c72ead5508009a8401a666d2130d0d3a3bbdfabf9b9b2530adbaf88ad0509ace'}
+  - {seq: 6, role: markers, filename: assets/KR6w0040_006.markers.yaml, hash: 'sha256:59ba2a15dfb895b7670000b5de857f5ab4c6d8ebbae30f7cec057ddf4deb798d'}
+  - {seq: 7, role: markers, filename: assets/KR6w0040_007.markers.yaml, hash: 'sha256:2295ed6ee0355108d5a9850ec14e444dcb6e75988cd6ec5fdb3a3ea24619cd18'}
+  - {seq: 8, role: markers, filename: assets/KR6w0040_008.markers.yaml, hash: 'sha256:d6dc5cc77d0e161cc2c8e3f8006ee1f0bc58e1470775b8cde29e756e5a82c078'}
+  - {seq: 9, role: markers, filename: assets/KR6w0040_009.markers.yaml, hash: 'sha256:693c2c4c89f23b41f3059371b15cf67415f02060ae278711deae21b4d2e51228'}
+  - {seq: 10, role: markers, filename: assets/KR6w0040_010.markers.yaml, hash: 'sha256:355f590876759afc58700199373647198679a6ee07018e873040ae17428e4244'}
+  - {seq: 11, role: markers, filename: assets/KR6w0040_011.markers.yaml, hash: 'sha256:91681897f077072d5b09b1720427e358fe0e73da76e73fe545d13db13f98e95e'}
+  - {seq: 12, role: markers, filename: assets/KR6w0040_012.markers.yaml, hash: 'sha256:198de3f327c49f572cf41a3e58af2f34ea6eced1b94374c7678b98cdf87cc766'}
+  - {seq: 13, role: markers, filename: assets/KR6w0040_013.markers.yaml, hash: 'sha256:75abbc15c2206e4865744e9efc0d8be3d96d6e09bfeb7987a516ef675260a595'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6w0040_D_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0040_D_000-mulu-2
+    span:
+    - front
+    - 437
+    - 437
+  label: 鈔
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0040_D_1a-juan-start
+    span:
+    - body
+    - 0
+    - 26867
+  label: 天台名目類聚鈔第一諸宗下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0040_D_1b-juan-start
+    span:
+    - body
+    - 0
+    - 21138
+  label: 天台名目類聚鈔第一
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0040_D_1b-mulu-1
+    span:
+    - body
+    - 21138
+    - 21138
+  label: 卷二上
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0040_D_2a-juan-start
+    span:
+    - body
+    - 0
+    - 25439
+  label: 天台教觀時名目私鈔應永五年戊寅二月六日始之
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6w0040_D_2b-juan-start
+    span:
+    - body
+    - 0
+    - 23640
+  label: 天台教觀時名目私鈔應永五年戊寅二月六日始之
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6w0040_D_3a-juan-start
+    span:
+    - body
+    - 0
+    - 30728
+  label: 天台名目類聚鈔第三
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6w0040_D_3b-juan-start
+    span:
+    - body
+    - 0
+    - 25668
+  label: 天台名目類聚鈔第三
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6w0040_D_4a-juan-start
+    span:
+    - body
+    - 0
+    - 29658
+  label: 天台名目類聚抄第四
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6w0040_D_4b-juan-start
+    span:
+    - body
+    - 0
+    - 24698
+  label: 天台名目類聚鈔第四私云七帖之內四末
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6w0040_D_4b-mulu-1
+    span:
+    - body
+    - 24698
+    - 24698
+  label: 卷五上
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6w0040_D_5a-juan-start
+    span:
+    - body
+    - 0
+    - 16970
+  label: 天台名目類聚鈔第五
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6w0040_D_5b-juan-start
+    span:
+    - body
+    - 0
+    - 21198
+  label: 天台名目類聚鈔第五
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6w0040_D_6a-juan-start
+    span:
+    - body
+    - 0
+    - 19628
+  label: 天台名目類聚抄第六
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6w0040_D_6b-juan-start
+    span:
+    - body
+    - 0
+    - 18647
+  label: 天台名目類聚抄第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6w0040_D_007-juan-start
+    span:
+    - body
+    - 0
+    - 21210
+  label: 天台名目類聚鈔第七全
+  type: juan
+  level: 1
+hash: sha256:07d0f28fb666b03fee9ee66d29b825586d0aee1b5364091de3470b7da6ec3752
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
