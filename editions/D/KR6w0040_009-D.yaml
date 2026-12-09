@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天台名目類聚鈔第四私云七帖之內四末, id: KR6w0040_D_4b-juan-start, juan_n: 4b, jhead: 天台名目類聚鈔第四私云七帖之內四末}
   - {type: 'cbeta:juan-end', offset: 24647, content: 天台名目類聚鈔第四末畢, id: KR6w0040_D_4b-juan-end, juan_n: 4b, jhead: 天台名目類聚鈔第四末畢}
-  - {type: 卷, offset: 24698, content: 卷五上, id: KR6w0040_D_4b-mulu-1, 'n': 5a}
+  - {type: 'cbeta:mulu', offset: 24698, content: 卷五上, id: KR6w0040_D_4b-mulu-1, 'n': 5a, mulu_type: 卷}
 metadata:
   title: 天台名目類聚鈔
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D40/D40n8903.xml
     old_id: D40n8903
-hash: sha256:e73d1d0f36a47b743506f944247981122476a359ed9c39fa8f8195df972c68ab
+hash: sha256:1f0cb54b018ad0b3fb8abdf304278e88613e02f524e20f80c0a56c9f6930e88b

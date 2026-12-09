@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天台名目類聚鈔第一, id: KR6w0040_D_1b-juan-start, juan_n: 1b, jhead: 天台名目類聚鈔第一}
   - {type: 'cbeta:juan-end', offset: 20997, content: 天台名目類聚鈔第一末畢, id: KR6w0040_D_1b-juan-end, juan_n: 1b, jhead: 天台名目類聚鈔第一末畢}
-  - {type: 卷, offset: 21138, content: 卷二上, id: KR6w0040_D_1b-mulu-1, 'n': 2a}
+  - {type: 'cbeta:mulu', offset: 21138, content: 卷二上, id: KR6w0040_D_1b-mulu-1, 'n': 2a, mulu_type: 卷}
 metadata:
   title: 天台名目類聚鈔
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D40/D40n8903.xml
     old_id: D40n8903
-hash: sha256:499f62113028a8a8c844a7eca884f0fbd159c75ec2d18b43ebbb500fc9eeea88
+hash: sha256:1c9f60ff6a7154596e482c23866b585c3866a634e073072b68ac7b933f4ed9a1
